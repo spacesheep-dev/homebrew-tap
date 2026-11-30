@@ -5,8 +5,8 @@
 class Sessionpipe < Formula
   desc "Open protocol and client for what your coding agents are doing"
   homepage "https://sessionpipe.org"
-  url "https://registry.npmjs.org/sessionpipe/-/sessionpipe-0.18.6.tgz"
-  sha256 "2e4208f05863ce9405e653b5663c204897bdeffe9ed599add3a53cb91e161073"
+  url "https://registry.npmjs.org/sessionpipe/-/sessionpipe-0.19.1.tgz"
+  sha256 "cd1953faab390c9a99742e962139cc7dfc1d5444281d7daf5e1f3097cb5306e2"
   license "Apache-2.0"
 
   depends_on "node"
